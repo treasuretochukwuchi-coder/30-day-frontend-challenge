@@ -1,0 +1,42 @@
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Group selector (Step 8 + starter stylesheet) */
+h1,
+h2,
+h3 {
+    color: #0b2a6b;
+}
+
+/* Element selectors (Step 6) */
+h1 {
+    font-size: 2rem;
+}
+
+p {
+    color: #334155;
+}
+
+a {
+    color: #1d4ed8;
+}
+
+/* Class selector (Step 7 + starter stylesheet) */
+.card {
+    background-color: white;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+/* ID selector (Step 7 + starter stylesheet) */
+#main-title {
+    text-transform: uppercase;
+}
+
+/* Descendant selector (Step 8 + starter stylesheet) */
+nav a {
+    text-decoration: none;
+}
