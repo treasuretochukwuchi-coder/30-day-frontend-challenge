@@ -1,0 +1,95 @@
+/*
+  5-color palette (Hex, RGB, HSL, and Named):
+  - Main: #0b2a6b / rgb(11, 42, 107)
+  - Accent: hsl(192, 82%, 31%)
+  - Dark text: #1f2937
+  - Light background: #f4f7fb
+  - White: white
+*/
+
+body {
+    background-color: #f4f7fb;
+    color: #1f2937;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+/* Group selector */
+h1,
+h2,
+h3 {
+    font-family: "Merriweather", serif;
+    font-weight: 700;
+    color: rgb(11, 42, 107);
+}
+
+/* Element selectors */
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    letter-spacing: 0.03em;
+}
+
+h3 {
+    font-size: 1.125rem;
+    color: hsl(192, 82%, 31%);
+}
+
+p {
+    color: #1f2937;
+}
+
+/* Hero background directly on <header> */
+header {
+    background-image:
+        linear-gradient(rgba(11, 42, 107, 0.8), rgba(31, 41, 55, 0.8)),
+        url("../images/profile photo.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+}
+
+header p {
+    color: white;
+}
+
+/* Class selector (original day-10 card rules kept) */
+.card {
+    background-color: white;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+/* ID selector */
+#main-title {
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+/* Descendant selector */
+nav a {
+    color: white;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+footer {
+    background-color: rgb(11, 42, 107);
+    color: white;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+footer p,
+footer a {
+    color: white;
+}
